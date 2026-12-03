@@ -45,18 +45,30 @@ chore: ネットワーク通信するため、hogeを追加<br>
 と書いた方がよりわかりやすい<br>
 
 ## gitコマンド一覧
+現在のブランチ確認  
 git branch  
+リモートブランチ一覧  
 git branch -r  
-git branch -D ローカルブランチ名
+ローカルブランチ削除  
+git branch -D ローカルブランチ名  
+ローカルブランチ切り替え  
 git switch ローカルブランチ名  
+ローカルブランチ作成  
 git switch -c ローカルブランチ名  
+リモートブランチを追跡するローカルブランチ作成  
 git switch --track リモートブランチ名  
+ローカルブランチがリモートブランチを追跡しているか確認  
 git branch -vv  
-git add ファイル名<br>
-git add .<br>
-git commit -m "コメント"<br>
-git push <br>
-git merge <br>
+変更したファイルをコミット対象としてステージングエリアに登録  
+git add ファイル名  
+全てのファイルをステージングエリアに登録  
+git add .  
+ローカルリポジトリに保存  
+git commit -m "コメント"  
+リモートリポジトリに反映  
+git push  
+メインブランチに反映  
+git merge  
 Vim表示時は、escキー→:wqと入力しEnter<br>
 
 ## uvプロジェクト作成
