@@ -45,11 +45,13 @@ chore: ネットワーク通信するため、hogeを追加<br>
 と書いた方がよりわかりやすい<br>
 
 ## gitコマンド一覧
-git branch<br>
-git branch -r<br>
-git checkout ローカルブランチ名<br>
-git checkout -b ローカルブランチ名　リモートブランチ名<br>
-git branch -vv<br>
+git branch  
+git branch -r  
+git branch -D ローカルブランチ名
+git switch ローカルブランチ名  
+git switch -c ローカルブランチ名  
+git switch --track リモートブランチ名  
+git branch -vv  
 git add ファイル名<br>
 git add .<br>
 git commit -m "コメント"<br>
@@ -58,9 +60,19 @@ git merge <br>
 Vim表示時は、escキー→:wqと入力しEnter<br>
 
 ## uvプロジェクト作成
-uvのインストール方法 PowerShell（インストール後はターミナルを開きなおす）<br>
-winget install --id=astral-sh.uv --e<br>
+uvのインストール方法 PowerShell（インストール後はターミナルを開きなおす）  
+winget install --id=astral-sh.uv --e  
 pythonのプロジェクトを作成する  
-uv init my-project<br>
-
-
+uv init my-project  
+作成される主なファイル  
+my-project/  
+├── .python-version  
+├── pyproject.toml  
+├── main.py  
+└── README.md  
+pythonのバージョンを指定  
+uv  python pin 3.12  
+uvにライブラリをインストールする場合  
+uv add ライブラリ名  
+pythonを実行  
+uv run python ファイル.py  
