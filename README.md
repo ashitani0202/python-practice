@@ -2,7 +2,7 @@
 github and python practice repositories<br>
 Possibility to use programming languages other than python<br>
 
-githubとpythonの練習用のリポジトリ<br>
+githubとpythonの練習用のリポジトリ  
 python以外のプログラム言語をあげる可能性あり<br>
 
 ## commit rules<br>
@@ -43,3 +43,50 @@ remove：削除（ファイル）<br>
 chore: hogeを追加ではなく<br>
 chore: ネットワーク通信するため、hogeを追加<br>
 と書いた方がよりわかりやすい<br>
+
+## gitコマンド一覧
+現在のブランチ確認  
+git branch  
+リモートブランチ一覧  
+git branch -r  
+ローカルブランチ削除  
+git branch -D ローカルブランチ名  
+ローカルブランチ切り替え  
+git switch ローカルブランチ名  
+ローカルブランチ作成  
+git switch -c ローカルブランチ名  
+リモートブランチを追跡するローカルブランチ作成  
+git switch --track リモートブランチ名  
+ローカルブランチがリモートブランチを追跡しているか確認  
+git branch -vv  
+変更したファイルをコミット対象としてステージングエリアに登録  
+git add ファイル名  
+全てのファイルをステージングエリアに登録  
+git add .  
+ローカルリポジトリに保存  
+git commit -m "コメント"  
+リモートリポジトリに反映  
+git push  
+メインブランチに反映  
+git merge  
+Vim表示時は、escキー→:wqと入力しEnter<br>
+リモートの情報を取得する  
+git fetch  
+
+## uvプロジェクト作成
+uvのインストール方法 PowerShell（インストール後はターミナルを開きなおす）  
+winget install --id=astral-sh.uv -e  
+pythonのプロジェクトを作成する  
+uv init my-project  
+作成される主なファイル  
+my-project/  
+├── .python-version  
+├── pyproject.toml  
+├── main.py  
+└── README.md  
+pythonのバージョンを指定  
+uv  python pin 3.12  
+uvにライブラリをインストールする場合  
+uv add ライブラリ名  
+pythonを実行  
+uv run python ファイル.py  
