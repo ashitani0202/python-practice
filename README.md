@@ -70,10 +70,12 @@ git push
 メインブランチに反映  
 git merge  
 Vim表示時は、escキー→:wqと入力しEnter<br>
+リモートの情報を取得する  
+git fetch  
 
 ## uvプロジェクト作成
 uvのインストール方法 PowerShell（インストール後はターミナルを開きなおす）  
-winget install --id=astral-sh.uv --e  
+winget install --id=astral-sh.uv -e  
 pythonのプロジェクトを作成する  
 uv init my-project  
 作成される主なファイル  
