@@ -2,7 +2,7 @@
 github and python practice repositories<br>
 Possibility to use programming languages other than python<br>
 
-githubとpythonの練習用のリポジトリ<br>
+githubとpythonの練習用のリポジトリ  
 python以外のプログラム言語をあげる可能性あり<br>
 
 ## commit rules<br>
@@ -56,3 +56,11 @@ git commit -m "コメント"<br>
 git push <br>
 git merge <br>
 Vim表示時は、escキー→:wqと入力しEnter<br>
+
+## uvプロジェクト作成
+uvのインストール方法 PowerShell（インストール後はターミナルを開きなおす）<br>
+winget install --id=astral-sh.uv --e<br>
+pythonのプロジェクトを作成する  
+uv init my-project<br>
+
+
