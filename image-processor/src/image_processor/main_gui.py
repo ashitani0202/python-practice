@@ -1,9 +1,9 @@
 from PySide6.QtWidgets import QMainWindow, QTabWidget
 from PySide6.QtGui import QIcon
-from SAM.object_tab import ObjectTab
-from image_Resize.resize_tab import ResizeTab
-from image_Splitter.tab_splitter import SplitterTab
-from image_augmentation.aug import Image_aug
+from image_processor.SAM.object_tab import ObjectTab
+from image_processor.image_Resize.resize_tab import ResizeTab
+from image_processor.image_Splitter.tab_splitter import SplitterTab
+from image_processor.image_augmentation.aug import Image_aug
 
 class MainWindow(QMainWindow):
     def __init__(self):

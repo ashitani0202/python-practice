@@ -4,9 +4,9 @@ from PySide6.QtWidgets import (
 )
 from PySide6.QtCore import Qt
 import os
-from SAM.image_label import ImageLabel
-from SAM.image_processor import paste_object_to_backgrounds
-from settings import DEFAULT_SAVE_DIR
+from image_processor.SAM.image_label import ImageLabel
+from image_processor.SAM.image_processor import paste_object_to_backgrounds
+from image_processor.settings import DEFAULT_SAVE_DIR
 
 
 class ObjectTab(QWidget):
