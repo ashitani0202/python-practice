@@ -45,14 +45,14 @@ chore: ネットワーク通信するため、hogeを追加<br>
 と書いた方がよりわかりやすい<br>
 
 ## gitコマンド一覧
-git branch
-git branch -r
-git checkout ローカルブランチ名
-git checkout -b ローカルブランチ名　リモートブランチ名
-git branch -vv
-git add ファイル名
-git add .
-git commit -m "コメント"
-git push 
-git merge 
-Vim表示時は、escキー→:wqと入力しEnter
+git branch<br>
+git branch -r<br>
+git checkout ローカルブランチ名<br>
+git checkout -b ローカルブランチ名　リモートブランチ名<br>
+git branch -vv<br>
+git add ファイル名<br>
+git add .<br>
+git commit -m "コメント"<br>
+git push <br>
+git merge <br>
+Vim表示時は、escキー→:wqと入力しEnter<br>
