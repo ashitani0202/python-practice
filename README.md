@@ -43,3 +43,16 @@ remove：削除（ファイル）<br>
 chore: hogeを追加ではなく<br>
 chore: ネットワーク通信するため、hogeを追加<br>
 と書いた方がよりわかりやすい<br>
+
+## gitコマンド一覧
+git branch
+git branch -r
+git checkout ローカルブランチ名
+git checkout -b ローカルブランチ名　リモートブランチ名
+git branch -vv
+git add ファイル名
+git add .
+git commit -m "コメント"
+git push 
+git merge 
+Vim表示時は、escキー→:wqと入力しEnter
